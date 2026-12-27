@@ -4,7 +4,7 @@
 **Date:** 2026-12-25 (original draft); **corrected 2026-12-27** under the M0.5.9.1 source-completeness correction — AIE-GOV-008 V03.4 traceability only; no other provision changed.
 **Prepared by:** Saffron (Perch operator), under the M0.5.9 draft assignment, as corrected by M0.5.9.1.
 **Milestone:** M0.5.9 (documentation and governance review only).
-**Publication:** NOT AUTHORIZED. **Implementation:** NOT AUTHORIZED.
+**Publication status (M0.5.9.2):** Review-branch publication of this draft: **authorized under M0.5.9.1 and completed** (published to `review` at commit `e10346da46051c5d89c84fe3f7d236dd2c0c6b1c`). Authoritative governance publication or adoption: **NOT AUTHORIZED**. **Implementation:** NOT AUTHORIZED. **Owner approval: NOT GRANTED; status remains DRAFT.**
 **This document authorizes nothing.** It is a proposed addendum prepared for owner review. Until the owner explicitly approves it, no provision below has any effect beyond what the existing records already establish.
 
 ---
@@ -116,7 +116,7 @@ Reporting means stating the exact condition and evidence, and awaiting owner dir
 
 ## I. Explicit non-authorization statement
 
-**This addendum, while in DRAFT status, authorizes no implementation, no milestone continuation, no repository mutation, no publication, and no external action.** It adopts no policy. It changes no status of any unresolved owner decision or open gate. Its only effect, if the owner approves it later, will be to consolidate and clarify boundaries that already exist; until then, the existing records govern exactly as they do today.
+**This addendum, while in DRAFT status, authorizes no implementation, no milestone continuation, no repository mutation, and no external action.** It grants no publication authority of its own: the addendum does not authorize its own publication; any publication must be separately authorized by the owner. The review publication already performed (corrected versions, published to `review` at commit `e10346da46051c5d89c84fe3f7d236dd2c0c6b1c`) was authorized by the M0.5.9.1 assignment (Section 9) and changes neither the draft status nor any authorization. It adopts no policy. It changes no status of any unresolved owner decision or open gate. Its only effect, if the owner approves it later, will be to consolidate and clarify boundaries that already exist; until then, the existing records govern exactly as they do today.
 
 In particular, and without limitation:
 
@@ -127,4 +127,4 @@ In particular, and without limitation:
 
 ---
 
-*End of draft. Prepared under the M0.5.9 assignment; local file only; not published; not approved.*
+*End of draft. Prepared under the M0.5.9 assignment, as corrected under M0.5.9.1 and M0.5.9.2. Published on the Lythora `review` branch for owner review under the M0.5.9.1 assignment (commit `e10346da46051c5d89c84fe3f7d236dd2c0c6b1c`); remains DRAFT - NOT OWNER-APPROVED; has no independent authority.*

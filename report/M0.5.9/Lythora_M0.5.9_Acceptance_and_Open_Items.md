@@ -4,13 +4,13 @@
 
 ## 1. Deliverable checklist
 
-| # | Deliverable | Path (local only) | Status |
+| # | Deliverable | Deliverable path | Status |
 |---|---|---|---|
-| 1 | Proposed Authorization Boundary Addendum (complete, marked DRAFT — NOT OWNER-APPROVED) | `report/M0.5.9/Lythora_M0.5.9_Authorization_Boundary_Addendum_DRAFT.md` | Drafted; submitted for owner review |
-| 2 | Governance source and traceability mapping | `report/M0.5.9/Lythora_M0.5.9_Governance_Source_and_Traceability.md` | Drafted; submitted for owner review |
-| 3 | This acceptance and open-items record | `report/M0.5.9/Lythora_M0.5.9_Acceptance_and_Open_Items.md` | Drafted; submitted for owner review |
+| 1 | Proposed Authorization Boundary Addendum (complete, marked DRAFT — NOT OWNER-APPROVED) | `report/M0.5.9/Lythora_M0.5.9_Authorization_Boundary_Addendum_DRAFT.md` | Drafted; submitted for owner review; published to `review` under M0.5.9.1; not owner-approved |
+| 2 | Governance source and traceability mapping | `report/M0.5.9/Lythora_M0.5.9_Governance_Source_and_Traceability.md` | Drafted; submitted for owner review; published to `review` under M0.5.9.1; not owner-approved |
+| 3 | This acceptance and open-items record | `report/M0.5.9/Lythora_M0.5.9_Acceptance_and_Open_Items.md` | Drafted; submitted for owner review; published to `review` under M0.5.9.1; not owner-approved |
 
-All three files exist locally, are non-empty, and are the only files created by this milestone. No existing file was modified, moved, or deleted.
+All three files exist, are non-empty, and are the only files created by this milestone. No existing file was modified, moved, or deleted. Publication status (M0.5.9.2): the corrected versions were published to the `review` branch under the M0.5.9.1 assignment (commit `e10346da46051c5d89c84fe3f7d236dd2c0c6b1c`).
 
 ## 2. Source materials inspected
 

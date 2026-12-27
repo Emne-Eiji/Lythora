@@ -66,4 +66,4 @@ This document maps every provision of the proposed addendum to the source docume
 
 ## 4. What this document is not
 
-Not a policy. Not an owner decision. Not a publication. It maps sources for the draft addendum so the owner can verify each provision's basis before approving or amending anything.
+It is not a policy. It is not an owner decision. It is not an authoritative governance publication. It is a documentation-review artifact published on the `review` branch under the specific M0.5.9.1 authorization (see the corrected source record, M0.5.9.1). Its publication does not adopt AIE-GOV-008 for Lythora and does not make the addendum effective. It maps sources for the draft addendum so the owner can verify each provision's basis before approving or amending anything.
