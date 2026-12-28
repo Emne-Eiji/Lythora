@@ -88,7 +88,7 @@ The following five statuses are distinct and must not be conflated:
 | **Approved** | The owner explicitly approved a stated decision or policy. |
 | **Authorized** | The owner explicitly permitted a stated activity or side effect. |
 
-**Acceptance of a report must not be represented as blanket approval** of every recommendation, technical assumption, unresolved risk, or open gate inside it. Each of those retains its own status until the owner acts on it individually. This addendum itself is **Drafted and Submitted**; it is not Accepted, Approved, or Authorized.
+**Acceptance of a report must not be represented as blanket approval** of every recommendation, technical assumption, unresolved risk, or open gate inside it. Each of those retains its own status until the owner acts on it individually. This addendum has been **drafted, submitted, and accepted as a documentation work product** by the owner (M0.5.9 acceptance; published to `review` under M0.5.9.1, as amended by M0.5.9.2); it is **not Approved** as effective Lythora governance policy and **not Authorized** to permit implementation or any other activity.
 
 ## G. Clean-room and provenance boundary
 

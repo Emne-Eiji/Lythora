@@ -85,7 +85,7 @@ AIE-GOV-008, "Agent Development and Delegation Policy", version 0.3.4 (release d
 - **Risk of unintended cross-project policy inheritance: lowest.** No provision is imported by default; agents cannot accidentally treat AIE-GOV-008 text as Lythora authority because the classification is explicit in S2 §2.1.
 - **Conflict resolution: not needed** — there is no imported rule to conflict with Lythora records. If a Lythora record and an AIE-GOV-008 extract disagree, Lythora's record governs by construction.
 - **Consequences for future assignments:** assignments continue to be written from Lythora records alone; AIE-GOV-008 extracts may be cited as illustrative consistency evidence, clearly labelled non-binding. No change to assignment format or volume.
-- **Additional decisions/documentation needed:** none. The current classification (S2 §2.1) already states Option A.
+- **Additional decisions/documentation needed:** one explicit owner decision record selecting Option A (see §3.3). The current classification (S2 §2.1) already states the interim treatment, but silence does not formally select Option A.
 - **Disadvantages/risks:** (i) Lythora forgoes any cross-project consistency benefit from formal adoption; (ii) future agents might still find AIE-GOV-008 extracts in the Library and assume applicability — mitigated by keeping the explicit classification in the traceability record (already present).
 
 #### Option B — Selective adoption
@@ -131,9 +131,9 @@ Rationale, from the inspected Lythora records:
 
 **Exact owner action required to make the decision effective:** one explicit statement selecting (a), (b), or (c) — e.g. "AIE-GOV-008 V03.4 is retained as a non-binding cross-project reference only" — recorded in a Lythora decision record. If (b), the owner additionally names the adopted provisions and their Lythora wording. If (c), the owner additionally defines pinning, amendment, supersession, conflict, and withdrawal rules.
 
-**Follow-on documentation after the owner decides:** (a) none beyond a short decision record confirming Option A; (b) one adoption record per provision (or one consolidated adoption record with an enumerated schedule); (c) an incorporation-rule document plus a conflict-resolution register — none of which exist now and none of which this brief creates.
+**Follow-on documentation after the owner decides:** (a) **an explicit owner decision record** selecting Option A and stating that AIE-GOV-008 V03.4 is retained as a non-binding cross-project reference (the current interim treatment becomes formally recorded, not merely preserved by default); (b) one adoption record per adopted provision (or one consolidated adoption record with an enumerated schedule); (c) an incorporation-rule document plus a conflict-resolution register — none of which exist now and none of which this brief creates.
 
-**This recommendation is not a decision.** The owner decides.
+**Confirmation versus amendment (M0.5.10.1).** Option B does not require the owner to edit the addendum text: the four flagged matters may be resolved by owner confirmation alone (no text change), by directing a specific narrow amendment (one or two sentences per item, applied in a follow-on correction), or by a combination of the two. If all four resolutions are confirmations, the addendum becomes effective unchanged under an explicit owner decision record. Option B′ is not a separate disposition: it is Option B completed by recording all four resolutions in the approval record (confirmations and amendments alike). The approval decision is not effective until the owner records the four resolutions; a bare "approve" without them leaves the flagged matters un-decided. The §4.4 amendment list above states what a textual amendment would look like if one is directed; confirmations require no text change.
 ## 4. Decision B — Authorization Boundary Addendum disposition
 
 ### 4.1 What the draft actually is (confirmed facts)
@@ -160,7 +160,7 @@ The draft (S1, `Lythora_M0.5.9_Authorization_Boundary_Addendum_DRAFT.md`, as cor
 
 **Should the addendum remain separate from any broader governance-policy adoption decision?** Yes. The addendum consolidates *Lythora's own* boundaries; AIE-GOV-008 adoption (Decision A) is a separate question about an *external* source. Coupling them would force the owner to decide both at once, and approving the addendum on its own merits is cleaner than making it hostage to the AIE-GOV-008 question (see §5).
 
-### 4.3 The four options
+**Role-gap note (reviewer and integrator, M0.5.10.1).** AIE-GOV-008 §2.3 defines an independent reviewer whose findings and evidence are advisory only, and §2.4 defines an integrator who combines approved work within an owner-authorized assignment and resolves only implementation details already determined by approved requirements, referring ambiguity/conflicts/direction changes to the owner. Lythora's M0.4 Clean-Room Implementation Governance §4 lists Spec author, Implementation agent, Behavioural observer, and Reviewer (runs §3 checks; independent of implementation): the Reviewer role is equivalent in function (independent, non-approving), but the terminology differs. **No Lythora record defines an integrator role**: a full search of the report set for "integrator" returns only the M0.5.10 brief and the M0.5.9 traceability alignment row. Parallel work exists in the M0.4 roadmap (M2/M3/M4 parallel tracks) and a separate behavioural-observer role, but no record assigns an integration/combination responsibility to a named role. This is a possible governance-design gap. It does not change the Decision A recommendation: the gap is an argument for Option B selective adoption of the integrator provision only if the owner names it explicitly (see §8 step 2), and it is not a reason to import the whole AIE-GOV-008 role model. No role is imported by default in this brief.
 
 **Option A — Approve the addendum substantially as drafted.**
 - *Advantages:* one decision, immediate consolidation, no re-drafting cost; every provision already traced.
@@ -264,7 +264,7 @@ Complete one block per decision. Leave unselected options blank. The owner signs
 ## 8. Required follow-on steps after the owner decides
 
 1. **Record the decision(s).** One owner decision record per decision, using §7's template, stating the option selected and (for B) the four item decisions, or (for A-Option-B/C) the adopted provisions or incorporation rules.
-2. **Decision A, Option B:** draft the adoption record(s) for the named provisions only; publish to `review` as documentation; do not import AIE-GOV-008 text beyond the supplied extracts without a new owner authorization to do so.
+2. **Decision A, Option B:** draft the adoption record(s) for the named provisions only, **including role provisions only where the owner explicitly names them** (see the role-gap note in §4.2: no role is imported by default); publish to `review` as documentation; do not import AIE-GOV-008 text beyond the supplied extracts without a new owner authorization to do so.
 3. **Decision A, Option C:** draft the incorporation-rule document (pinning, amendments, supersession, conflicts, withdrawal); only then make AIE-GOV-008 effective for Lythora.
 4. **Decision A, Option A:** no follow-on documentation required beyond the decision record; the existing S2 §2.1 classification already states the position.
 5. **Decision B, Option A:** record approval; no text change; the addendum becomes effective policy as drafted.
