@@ -1,0 +1,35 @@
+{
+  "name": "lythora",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lythora - a minimalist, elegant, and practical desktop video player. Early runnable shell preview (M0.6).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tauri dev",
+    "dev:frontend": "vite",
+    "build:frontend": "tsc --noEmit && vite build",
+    "build": "tauri build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "prettier": "^3.0.0",
+    "typescript-eslint": "^8.0.0",
+    "globals": "^16.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,7 @@
+# Pinned to the stable Rust toolchain available at the M0.6 bootstrap
+# (2026-12-30). Bumping this pin is a deliberate decision, not a
+# side effect of a build.
+[toolchain]
+channel = "1.101.0"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

@@ -1,0 +1,25 @@
+[package]
+name = "lythora"
+version = "0.1.0"
+description = "Lythora - minimalist desktop video player (M0.6 shell preview)"
+authors = ["Lythora"]
+license = "MIT"
+edition = "2021"
+rust-version = "1.92"
+
+[lib]
+name = "lythora_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "lythora"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "=2.13.1", features = [] }
+tauri-plugin-opener = "=2.7.3"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,92 @@
+/* Lythora shell preview - original, minimalist styling. No external assets. */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f7f6f3;
+  --fg: #1c1b19;
+  --muted: #6b675f;
+  --accent: #b3541e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171512;
+    --fg: #ece9e3;
+    --muted: #a09a8f;
+    --accent: #e07a3c;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.shell__title {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.shell__tagline {
+  margin: 0;
+  color: var(--muted);
+}
+
+.shell__note {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.shell__facts {
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.25rem 1rem;
+  text-align: left;
+}
+
+.shell__facts div {
+  display: contents;
+}
+
+.shell__facts dt {
+  color: var(--muted);
+}
+
+.shell__facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.shell__error {
+  color: var(--accent);
+}
